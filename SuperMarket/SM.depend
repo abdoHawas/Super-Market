@@ -1,0 +1,354 @@
+# depslib dependency file v1.0
+1512670458 source:d:\fci\year #2\term # 1\oop\supermarket1\customer.cpp
+	"Customer.h"
+
+1512670721 d:\fci\year #2\term # 1\oop\supermarket1\customer.h
+	"Item.h"
+	"Time.h"
+	"TheStock.h"
+	"ShoppingItem.h"
+	<stdlib.h>
+	<time.h>
+
+1512667580 d:\fci\year #2\term # 1\oop\supermarket1\item.h
+	<iostream>
+	<string>
+
+1512667775 d:\fci\year #2\term # 1\oop\supermarket1\time.h
+	<iostream>
+	<iomanip>
+
+1512667634 d:\fci\year #2\term # 1\oop\supermarket1\thestock.h
+	"Item.h"
+	<fstream>
+	<iomanip>
+
+1512667590 source:d:\fci\year #2\term # 1\oop\supermarket1\item.cpp
+	"Item.h"
+	<iostream>
+
+1512670676 source:d:\fci\year #2\term # 1\oop\supermarket1\main.cpp
+	<iostream>
+	<fstream>
+	"Item.h"
+	"TheStock.h"
+	"customer.h"
+	<time.h>
+	<stdlib.h>
+	"Time.h"
+
+1512667647 source:d:\fci\year #2\term # 1\oop\supermarket1\thestock.cpp
+	"TheStock.h"
+
+1512667782 source:d:\fci\year #2\term # 1\oop\supermarket1\time.cpp
+	"Time.h"
+
+1512670778 d:\fci\year #2\term # 1\oop\supermarket1\shoppingitem.h
+	"Item.h"
+
+1512670761 source:d:\fci\year #2\term # 1\oop\supermarket1\shoppingitem.cpp
+	"ShoppingItem.h"
+
+1512670761 source:e:\fci\year #2\term # 1\oop\supermarket1\shoppingitem.cpp
+	"ShoppingItem.h"
+
+1513592172 e:\fci\year #2\term # 1\oop\supermarket1\shoppingitem.h
+	"Item.h"
+
+1513589660 e:\fci\year #2\term # 1\oop\supermarket1\item.h
+	<iostream>
+	<string>
+
+1513098870 source:e:\fci\year #2\term # 1\oop\supermarket1\time.cpp
+	"Time.h"
+
+1513098158 e:\fci\year #2\term # 1\oop\supermarket1\time.h
+	<iostream>
+	<iomanip>
+
+1513615167 source:e:\fci\year #2\term # 1\oop\supermarket1\customer.cpp
+	"Customer.h"
+
+1513611153 e:\fci\year #2\term # 1\oop\supermarket1\customer.h
+	"Item.h"
+	"Time.h"
+	"TheStock.h"
+	"ShoppingItem.h"
+	<stdlib.h>
+	<time.h>
+
+1513592955 e:\fci\year #2\term # 1\oop\supermarket1\thestock.h
+	"Item.h"
+	<fstream>
+	<iomanip>
+
+1513609413 source:e:\fci\year #2\term # 1\oop\supermarket1\item.cpp
+	"Item.h"
+	<iostream>
+	<iomanip>
+
+1513615021 source:e:\fci\year #2\term # 1\oop\supermarket1\main.cpp
+	<iostream>
+	<fstream>
+	"Item.h"
+	"TheStock.h"
+	"customer.h"
+	<time.h>
+	<string>
+	<stdlib.h>
+	"Time.h"
+	"admin.h"
+	<cmath>
+
+1513615049 e:\fci\year #2\term # 1\oop\supermarket1\include\admin.h
+	<string>
+	"../item.h"
+	"../customer.h"
+	"../ShoppingItem.h"
+	"../TheStock.h"
+	"../Time.h"
+
+1513615460 source:e:\fci\year #2\term # 1\oop\supermarket1\src\admin.cpp
+	"admin.h"
+
+1513609450 source:e:\fci\year #2\term # 1\oop\supermarket1\thestock.cpp
+	"TheStock.h"
+	<fstream>
+
+1514055888 source:c:\users\abd elrahman ahmed\desktop\supermarket1\customer.cpp
+	"Customer.h"
+
+1513947574 c:\users\abd elrahman ahmed\desktop\supermarket1\customer.h
+	"Item.h"
+	"Time.h"
+	"TheStock.h"
+	"ShoppingItem.h"
+	<stdlib.h>
+	<time.h>
+	<Person.h>
+
+1513589662 c:\users\abd elrahman ahmed\desktop\supermarket1\item.h
+	<iostream>
+	<string>
+
+1513894708 c:\users\abd elrahman ahmed\desktop\supermarket1\time.h
+	<iostream>
+	<stdlib.h>
+	<time.h>
+	<iomanip>
+
+1513592956 c:\users\abd elrahman ahmed\desktop\supermarket1\thestock.h
+	"Item.h"
+	<fstream>
+	<iomanip>
+
+1513592174 c:\users\abd elrahman ahmed\desktop\supermarket1\shoppingitem.h
+	"Item.h"
+
+1513653519 source:c:\users\abd elrahman ahmed\desktop\supermarket1\item.cpp
+	"Item.h"
+	<iostream>
+	<iomanip>
+
+1514056370 source:c:\users\abd elrahman ahmed\desktop\supermarket1\main.cpp
+	<iostream>
+	<fstream>
+	"Item.h"
+	"TheStock.h"
+	"customer.h"
+	<time.h>
+	<string>
+	<stdlib.h>
+	"Time.h"
+	"admin.h"
+	<cmath>
+	<stdlib.h>
+
+1513947606 c:\users\abd elrahman ahmed\desktop\supermarket1\include\admin.h
+	<string>
+	"../item.h"
+	"../customer.h"
+	"../ShoppingItem.h"
+	"../TheStock.h"
+	"../Time.h"
+	<windows.h>
+	<time.h>
+	<Person.h>
+
+1512670762 source:c:\users\abd elrahman ahmed\desktop\supermarket1\shoppingitem.cpp
+	"ShoppingItem.h"
+
+1514055634 source:c:\users\abd elrahman ahmed\desktop\supermarket1\src\admin.cpp
+	"admin.h"
+
+1514056536 source:c:\users\abd elrahman ahmed\desktop\supermarket1\thestock.cpp
+	"TheStock.h"
+	<fstream>
+
+1514053349 source:c:\users\abd elrahman ahmed\desktop\supermarket1\time.cpp
+	"Time.h"
+
+1513653519 source:c:\users\abd elrahman ahmed\desktop\study\supermarket1\item.cpp
+	"Item.h"
+	<iostream>
+	<iomanip>
+
+1513589662 c:\users\abd elrahman ahmed\desktop\study\supermarket1\item.h
+	<iostream>
+	<string>
+
+1512670762 source:c:\users\abd elrahman ahmed\desktop\study\supermarket1\shoppingitem.cpp
+	"ShoppingItem.h"
+
+1513592174 c:\users\abd elrahman ahmed\desktop\study\supermarket1\shoppingitem.h
+	"Item.h"
+
+1513653519 source:c:\users\abd elrahman ahmed\desktop\study\supermarket1\thestock.cpp
+	"TheStock.h"
+	<fstream>
+
+1513592956 c:\users\abd elrahman ahmed\desktop\study\supermarket1\thestock.h
+	"Item.h"
+	<fstream>
+	<iomanip>
+
+1513894708 source:c:\users\abd elrahman ahmed\desktop\study\supermarket1\time.cpp
+	"Time.h"
+
+1513894708 c:\users\abd elrahman ahmed\desktop\study\supermarket1\time.h
+	<iostream>
+	<stdlib.h>
+	<time.h>
+	<iomanip>
+
+1513940244 source:c:\users\abd elrahman ahmed\desktop\study\supermarket1\customer.cpp
+	"Customer.h"
+
+1513947574 c:\users\abd elrahman ahmed\desktop\study\supermarket1\customer.h
+	"Item.h"
+	"Time.h"
+	"TheStock.h"
+	"ShoppingItem.h"
+	<stdlib.h>
+	<time.h>
+	<Person.h>
+
+1513944393 source:c:\users\abd elrahman ahmed\desktop\study\supermarket1\main.cpp
+	<iostream>
+	<fstream>
+	"Item.h"
+	"TheStock.h"
+	"customer.h"
+	<time.h>
+	<string>
+	<stdlib.h>
+	"Time.h"
+	"admin.h"
+	<cmath>
+	<stdlib.h>
+
+1513947606 c:\users\abd elrahman ahmed\desktop\study\supermarket1\include\admin.h
+	<string>
+	"../item.h"
+	"../customer.h"
+	"../ShoppingItem.h"
+	"../TheStock.h"
+	"../Time.h"
+	<windows.h>
+	<time.h>
+	<Person.h>
+
+1513958632 source:c:\users\abd elrahman ahmed\desktop\study\supermarket1\src\admin.cpp
+	"admin.h"
+
+1513947293 source:c:\users\abd elrahman ahmed\desktop\study\supermarket1\src\person.cpp
+	"Person.h"
+
+1513947240 c:\users\abd elrahman ahmed\desktop\study\supermarket1\include\person.h
+	<string>
+
+1513947240 c:\users\abd elrahman ahmed\desktop\supermarket1\include\person.h
+	<string>
+
+1513947293 source:c:\users\abd elrahman ahmed\desktop\supermarket1\src\person.cpp
+	"Person.h"
+
+1513653519 source:c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\item.cpp
+	"Item.h"
+	<iostream>
+	<iomanip>
+
+1513589662 c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\item.h
+	<iostream>
+	<string>
+
+1514491038 source:c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\main.cpp
+	<iostream>
+	<fstream>
+	"Item.h"
+	"TheStock.h"
+	"customer.h"
+	<time.h>
+	<string>
+	<stdlib.h>
+	"Time.h"
+	"admin.h"
+	<cmath>
+	<stdlib.h>
+
+1513592956 c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\thestock.h
+	"Item.h"
+	<fstream>
+	<iomanip>
+
+1513947574 c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\customer.h
+	"Item.h"
+	"Time.h"
+	"TheStock.h"
+	"ShoppingItem.h"
+	<stdlib.h>
+	<time.h>
+	<Person.h>
+
+1513894708 c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\time.h
+	<iostream>
+	<stdlib.h>
+	<time.h>
+	<iomanip>
+
+1513592174 c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\shoppingitem.h
+	"Item.h"
+
+1513947240 c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\include\person.h
+	<string>
+
+1513947606 c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\include\admin.h
+	<string>
+	"../item.h"
+	"../customer.h"
+	"../ShoppingItem.h"
+	"../TheStock.h"
+	"../Time.h"
+	<windows.h>
+	<time.h>
+	<Person.h>
+
+1512670762 source:c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\shoppingitem.cpp
+	"ShoppingItem.h"
+
+1514055634 source:c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\src\admin.cpp
+	"admin.h"
+
+1513947293 source:c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\src\person.cpp
+	"Person.h"
+
+1514565593 source:c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\thestock.cpp
+	"TheStock.h"
+	<fstream>
+
+1514053349 source:c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\time.cpp
+	"Time.h"
+
+1514211443 source:c:\users\abd elrahman ahmed\desktop\study\oop_project_supermarket semolation\oop_project_supermarket\customer.cpp
+	"Customer.h"
+
