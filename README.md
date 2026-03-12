@@ -14,7 +14,7 @@ Simple C++ application that allow the user "Admin to manage super market" and "C
 * Buy an Item.
 * see Total receipt.
 
-##Requirments :
+## Requirments :
 * C++ IDE.
 * C++ compiler.
 
